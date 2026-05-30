@@ -1,6 +1,6 @@
 {
   "name": "Inkaa My Savings",
-  "short_name": "Inkaa",
+  "short_name": "InkSavings",
   "description": "Track your savings goals, lock milestones, and grow your wealth with Inkaa.",
   "start_url": "./index.html",
   "scope": "./",
